@@ -114,7 +114,7 @@
         <dependency>
             <groupId>io.sentry</groupId>
             <artifactId>sentry-logback</artifactId>
-            <version>7.18.0</version>
+            <version>8.50.1</version>
         </dependency>
 
         <dependency>
